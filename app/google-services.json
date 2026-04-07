@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073318074177",
+    "project_id": "worldcup-8912c",
+    "storage_bucket": "worldcup-8912c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073318074177:android:6bac4ec1295a9852b733c0",
+        "android_client_info": {
+          "package_name": "com.example.myworldcupapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1m63rzEXsB9Iaz2COCofdEYWJSld4It4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
